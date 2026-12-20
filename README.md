@@ -2,7 +2,7 @@
   
 # 🛡️ NovaCyberBarrier Firewall Project 🔥
 
-<img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" />
+<a href="LICENSE">Rights and prior MIT terms</a>
 <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/Platform-Linux-green?logo=linux&logoColor=white" alt="Platform" />
 <img src="https://img.shields.io/badge/Status-Active-brightgreen" alt="Status" />
@@ -238,6 +238,6 @@ git clone https://github.com/ZeroHack01/novacyberbarrier-firewall-project.git &&
   
 ### 📜 License
   
-This project is licensed under the MIT License - see the LICENSE file for details.
+See [LICENSE](LICENSE) for restrictions on new material and existing MIT grants.
 
 </div>
